@@ -102,3 +102,4 @@ from (
     from retail_sales_data
     group by salesperson_id
 ) t;
+
